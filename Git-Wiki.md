@@ -1,6 +1,18 @@
 # Was ist Git?
 Git ist ein weit verbreitetes Open-Source-Tool zur Versionierung von Software.
 
+# Allgemeine Regeln
+* Es wird nicht auf dem Masterbranch gearbeitet
+* Pro Issue wird ein neuer Branch erstellt
+* Merges in den Master erfolgen nur am Sprintende
+
+
+# Regeln für Commit-Messages
+![](https://cbea.ms/content/images/size/w2000/2021/01/git_commit_2x.png)
+
+* Commit Messages sollten etwa 1-2 Sätze mit ca. 50 Zeichen umfassen und kurz und knapp erläutern, was getan wurde
+* Zu Beginn sollte die Github-Issuenummer stehen (z.B. Issue #8)
+
 # Was sind gängige Git-Befehle?
 ## git clone \<SSH>
 Klont das gewünschte Projekt aus dem SSH Link und legt es lokal ab
