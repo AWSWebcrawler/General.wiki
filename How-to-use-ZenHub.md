@@ -1,1 +1,1 @@
-Um auf ZenHub über GitHub zugreifen zu können müsst ihr die Browser Extension installieren. Diese ist nur für Firefox und Chrome verfügbar. 
+Um auf ZenHub über GitHub zugreifen zu können, müsst ihr die Browser Extension installieren. !!!Diese ist nur für Firefox und Chrome verfügbar!!!
