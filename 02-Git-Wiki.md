@@ -16,8 +16,8 @@ Git ist ein weit verbreitetes Open-Source-Tool zur Versionierung von Software.
 * Commit Messages werden auf Deutsch verfasst
 
 # Was sind gängige Git-Befehle?
-### `git clone <url>`
-Klont das gewünschte Projekt aus dem Link und legt es lokal ab
+### `git clone <url / repository name> [<target folder>]`
+Klont das gewünschte Projekt aus dem Link bzw. hinterlegten Alias und legt es lokal ab
 ### `git status `
 Zeigt Dateien an, die seit der letzten Version geändert wurden
 ### `git add <file name>`
