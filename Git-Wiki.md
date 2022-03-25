@@ -15,27 +15,27 @@ Git ist ein weit verbreitetes Open-Source-Tool zur Versionierung von Software.
 * Commit Messages werden auf Deutsch verfasst
 
 # Was sind gängige Git-Befehle?
-## git clone \<SSH>
+### git clone \<SSH>
 Klont das gewünschte Projekt aus dem SSH Link und legt es lokal ab
-## git status 
+### git status 
 Zeigt Dateien an, die seit der letzten Version geändert wurden
-## git add \<file name>
+### git add \<file name>
 Legt alle Dateien, die seit der letzten Version geändert wurden, in den Index ab, von dem aus dann der Commit (also die Dateiaktualisierung) durchgeführt wird
-## git commit -m \<commit message>
+### git commit -m \<commit message>
 Führt den Commit lokal anhand der Dateien im Index mit der gewünschten Nachricht durch
-## git push \[\<server name> \<branch name>]
+### git push \[\<server name> \<branch name>]
 Sollen die Änderungen nun auch auf das Git-Projekt und nicht nur lokal angewendet werden, muss gepusht werden. Der Push beinhaltet den Servernamen und den Branchnamen (z.B. git push origin master)
-## git fetch
+### git fetch
 Überprüft das entfernte Repository nach Änderungen, wendet diese aber noch nicht auf den lokalen Code an.
-## git merge
+### git merge
 Merge lädt Änderungen (also macht einen fetch) und synchronisiert diese gegebenenfalls direkt in den lokalen Workspace
-## git pull
+### git pull
 Führt git fetch und git merge direkt zusammen in einem Befehl aus.
-## git branch
+### git branch
 Listet alle Branches auf
-## git branch \<branch name>
+### git branch \<branch name>
 Legt einen neuen Branch mit dem angegebenen branch name an
-## git checkout \<branch name>
+### git checkout \<branch name>
 Wechselt auf den Branch mit dem angegebenen branch name
-## git restore \<file name>
+### git restore \<file name>
 Verwirft Änderungen an der Datei seit der letzten Version
