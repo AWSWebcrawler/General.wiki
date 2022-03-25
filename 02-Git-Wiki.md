@@ -6,6 +6,7 @@ Git ist ein weit verbreitetes Open-Source-Tool zur Versionierung von Software.
 * Pro Issue wird ein neuer Branch erstellt
 * Wenn ein Issue bzw. ein Branch fertig ist, wird eine Pull Request auf Github erstellt
 * Merges der Pull Request in den Master erfolgen erst am Sprintende (vorheriges Code-Review im Team)
+* Bei beendetem Tagwerk soll der Branch ins Remote-Repository gepusht werden um Datenverlust zu vermeiden
 
 
 # Regeln für Commit-Messages
