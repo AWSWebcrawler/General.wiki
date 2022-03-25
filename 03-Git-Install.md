@@ -19,3 +19,5 @@ Mit den Befehlen `pwd` zum Anzeigen des aktuellen aktiven Verzeichnisses, `cd <p
 Mit `git init` wird der aktive Ordner dafür vorbereitet Repositories zu speichern.
 
 Anschließend kann mit `git remote add <name> <url>` ein Remote-Repository in Git registriert werden. Bei \<name> handelt es sich um einen Namen, der lokal vergeben wird. Bei \<url> handelt es sich um den Web-Pfad zum Repository.
+
+`git clone <url / name> [<target folder>]` klont dann das Projekt in den gewünschten Ordner.
