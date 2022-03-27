@@ -42,7 +42,7 @@ Die Verbindung zu einem Remote Repository über SSH ist ein Weg um eine authenti
 ![2022-03-27_14h46_30](https://user-images.githubusercontent.com/102309432/160282124-e5bce2d5-1768-485d-8206-7d7ddd8e8665.png)
 
 
-
+## Klonen eines Remote-Repositorys (Sourcetree)
 ![2022-03-27_15h12_28](https://user-images.githubusercontent.com/102309432/160283351-26ca92cb-688f-46db-a1eb-9c9a30da22a9.png)
 ![2022-03-27_15h14_07](https://user-images.githubusercontent.com/102309432/160283357-892a6bfa-8cf6-4e0c-a44a-af75820401d8.png)
 ![2022-03-27_15h14_15](https://user-images.githubusercontent.com/102309432/160283371-11feaea3-6950-4ce8-b020-38008f32415f.png)
