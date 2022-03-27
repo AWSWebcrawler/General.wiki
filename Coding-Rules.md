@@ -1,1 +1,1 @@
-# Zum Einrücken werden Tabs verwendet ... keine Leerzeichen. (ง'̀-'́)ง
+# Zum Einrücken werden Tabs verwendet ... keine Leerzeichen. (ง'-')ง
