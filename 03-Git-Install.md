@@ -20,4 +20,4 @@ Mit `git init` wird der aktive Ordner dafür vorbereitet Repositories zu speiche
 
 Anschließend kann mit `git remote add <name> <url>` ein Remote-Repository in Git registriert werden. Bei \<name> handelt es sich um einen Namen, der lokal vergeben wird. Bei \<url> handelt es sich um den Web-Pfad zum Repository.
 
-`git clone <url / name> [<target folder>]` klont dann das Projekt in den gewünschten Ordner. Dabei wird immer der main/master Branch geklont. Um einen anderen Branch zu klonen muss die variable `-b <branchname>` zum Befehl hinzugefügt werden. `git clone -b <branchname> <url/repository name> [<target folder>]`
+`git clone <url / name> [<target folder>]` klont dann das Projekt in den gewünschten Ordner. Um einen anderen Branch zu klonen muss die variable `-b <branchname>` zum Befehl hinzugefügt werden. `git clone -b <branchname> <url/repository name> [<target folder>]`
