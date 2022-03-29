@@ -54,6 +54,7 @@ Mit verbundenem Account werden euch auch gleich eure eigenen Repos und auch die 
 ![2022-03-27_15h15_02](https://user-images.githubusercontent.com/102309432/160283378-32e63c18-b589-43c4-b252-520187d46db2.png)
 ![2022-03-27_15h16_16](https://user-images.githubusercontent.com/102309432/160283382-dbbabbb8-0065-4177-b507-1570bc954b18.png)
 
-Wenn man das Remote Repository in ein lokales geklont hat bekommt man die selben Optionen wie mit Git auf der Kommandozeile
+Wenn man das Remote Repository in ein lokales geklont hat bekommt man die selben Optionen wie mit Git auf der Kommandozeile.
+
 ![2022-03-27_15h17_08](https://user-images.githubusercontent.com/102309432/160283384-1ac87a80-a8d0-45e4-b30d-50cf060cbddd.png)
 
