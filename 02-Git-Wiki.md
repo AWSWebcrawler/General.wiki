@@ -57,4 +57,4 @@ Anzeigen einzelner tags und den damit markierten Commits. `-a` für annotierte t
 ### `git tag <tag> [<targetcommit nr.>] [-m "<tag message>"]`
 Erstellen von tags für bestehende Commits. Message kann beschreibend für das tag sein.
 ### `git checkout <tag>` 
-Repository mit Stand des tag Zeitpunkts wird angezeigt. ACHTUNG!!! Commits in diesem Zustand erfolgen losgelöst von Branches und HEAD. 
+Repository mit Stand des tag Zeitpunkts wird angezeigt. ACHTUNG!!! Commits in diesem Zustand erfolgen losgelöst von Branches und HEAD. Will man auf Zustand eines Releases aufsetzen dann bestenfalls Branch erstellen. 
