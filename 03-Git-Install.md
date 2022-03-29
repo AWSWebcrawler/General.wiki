@@ -43,12 +43,17 @@ Die Verbindung zu einem Remote Repository über SSH ist ein Weg um eine authenti
 
 
 ## Klonen eines Remote-Repositorys (Sourcetree)
+Um ein Repository zu klonen ist es gut erstmal euren Github Account in Sourcetree hinzuzufügen. Das geht am einfachsten über OAuth (Open Authorization). Letztendlich öffnet sich ein Browserfenster über das ihr authentifiziert werdet bzw. euch authentifizieren könnt.  
 ![2022-03-27_15h12_28](https://user-images.githubusercontent.com/102309432/160283351-26ca92cb-688f-46db-a1eb-9c9a30da22a9.png)
+
 ![2022-03-27_15h14_07](https://user-images.githubusercontent.com/102309432/160283357-892a6bfa-8cf6-4e0c-a44a-af75820401d8.png)
 ![2022-03-27_15h14_15](https://user-images.githubusercontent.com/102309432/160283371-11feaea3-6950-4ce8-b020-38008f32415f.png)
 
+Mit verbundenem Account werden euch auch gleich eure eigenen Repos und auch die von euren Organisationen angezeigt. Von dort aus ist das Klonen nur noch eine paar einfache Klicks entfernt (siehe Bilder).
 ![2022-03-27_15h14_52](https://user-images.githubusercontent.com/102309432/160283376-f1478f5b-8963-4c82-9065-78d7da6f1f97.png)
 ![2022-03-27_15h15_02](https://user-images.githubusercontent.com/102309432/160283378-32e63c18-b589-43c4-b252-520187d46db2.png)
 ![2022-03-27_15h16_16](https://user-images.githubusercontent.com/102309432/160283382-dbbabbb8-0065-4177-b507-1570bc954b18.png)
+
+Wenn man das Remote Repository in ein lokales geklont hat bekommt man die selben Optionen wie mit Git auf der Kommandozeile
 ![2022-03-27_15h17_08](https://user-images.githubusercontent.com/102309432/160283384-1ac87a80-a8d0-45e4-b30d-50cf060cbddd.png)
 
