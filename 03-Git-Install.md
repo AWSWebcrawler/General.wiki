@@ -58,3 +58,9 @@ Wenn man das Remote Repository in ein lokales geklont hat bekommt man die selben
 
 ![2022-03-27_15h17_08](https://user-images.githubusercontent.com/102309432/160283384-1ac87a80-a8d0-45e4-b30d-50cf060cbddd.png)
 
+So sieht man unter "Commit" diesmal graphisch die staged bzw unstaged Files und bekommt auch ein Textfeld für die Commit Message geboten.
+
+![2022-03-29_15h52_26](https://user-images.githubusercontent.com/102309432/160627495-6d79587a-ce50-4428-ab60-0ceef0eb0717.png)
+
+
+
