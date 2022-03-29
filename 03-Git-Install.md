@@ -31,14 +31,14 @@ Die heruntergeladene Setup-Datei wie gewohnt ausführen.
 Im ersten Dialogschritt einfach auf "Überspringen" klicken, da wir ja nicht mit Bitbucket arbeiten.
 ![2022-03-27_14h41_21](https://user-images.githubusercontent.com/102309432/160282099-babf81c6-84ff-45af-a7dc-cef9aef68956.png)
 
-In meinem Fall war Git bereits auf meinem Rechner installiert was vom Installations-Wizard erkannt wurde. Ist das bei euch nicht der Fall, dann einfach das Feld bei Git angehakt lassen und das Versionsverwaltungsprogramm wird automatisch für euch heruntergeladen. Der Haken bei Mercurial kann entfernt werden. Es handelt sich dabei um eine Alternative zu Git, welche jedoch in unserem Fall nicht benötigt wird. Windows Nutzern wird empfohlen unter "erweiterte Optionen" die Funktion zur automatischen Korrektur des Zeilenumbruch-Verhaltens zu aktivieren. Kurz und knapp erklärt: Windows nutzt andere Steuerzeichen für einen Zeilenumbruch als Linux und Mac OS. Ohne die Korrektur kann es auf Windows vorkommen das Dateien, die von Mac/Linux kommen, nicht richtig formatiert werden. 
+In meinem Fall war Git bereits auf meinem Rechner installiert, was vom Installations-Wizard erkannt wurde. Ist das bei euch nicht der Fall, dann einfach das Feld bei Git angehakt lassen und das Versionsverwaltungsprogramm wird automatisch für euch heruntergeladen. Der Haken bei Mercurial kann entfernt werden. Es handelt sich dabei um eine Alternative zu Git, welche jedoch in unserem Fall nicht benötigt wird. Windows Nutzern wird empfohlen unter "erweiterte Optionen" die Funktion zur automatischen Korrektur des Zeilenumbruch-Verhaltens zu aktivieren. Kurz und knapp erklärt: Windows nutzt andere Steuerzeichen für einen Zeilenumbruch als Linux und Mac OS. Ohne die Korrektur kann es auf Windows vorkommen das Dateien, die von Mac/Linux kommen, nicht richtig formatiert werden. 
 
 ![2022-03-27_14h46_00](https://user-images.githubusercontent.com/102309432/160282103-8dc1a166-5a68-4039-a712-768ff459ba17.png)
 
 Wie auch schon auf der Kommandozeile muss man einen Namen und eine E-Mail konfigurieren, womit dann die Commits gekennzeichnet werden.
 ![2022-03-27_14h46_14](https://user-images.githubusercontent.com/102309432/160282107-bf2d236f-f402-4515-9d47-39cd695af141.png)
 
-Die Verbindung zu einem Remote Repository über SSH ist ein Weg um eine authentifizierte Verbindung für push und pull herzustellen. Bietet damit eine Alternative zur Authentifizierung über Username und Password (bzw. Personal access token). 
+Die Verbindung zu einem Remote Repository über SSH ist ein Weg um eine authentifizierte Verbindung für push und pull herzustellen. Bietet damit eine Alternative zur Authentifizierung über Username und Password (bzw. Personal access token). Ich habe bis jetzt nur Erfahrungen mit dem Github Access Token gemacht, also verzichte ich an dieser Stelle auf den SSH-Key.
 ![2022-03-27_14h46_30](https://user-images.githubusercontent.com/102309432/160282124-e5bce2d5-1768-485d-8206-7d7ddd8e8665.png)
 
 
