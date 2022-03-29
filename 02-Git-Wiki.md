@@ -50,9 +50,9 @@ Weitere Infos zu git log unter folgendem Link. [https://git-scm.com/book/de/v2/G
 # Was ist ein Git-tag?
 Tags werden genutzt um einen bestimmten Zeitpunkt in der Versionshistorie zu kennzeichnen. z.B. v1.7.3, v2.0.0
 Tags sollten nicht gelöscht oder geändert werden, weil sonst die .
-### Anzeigen aller Tags
-`git tag`
-### Anzeigen einzelner Tags mit damit markierten Commits
-`git show <tag name>`
-### Erstellen von Tags (Message kann beschreiben für das Tag sein)
-`git tag <tag name> [<targetcommit nr.>] [-m "<tag message>"]`
+### `git tag`
+Anzeigen aller Tags
+### `git show <tag name>`
+Anzeigen einzelner Tags mit damit markierten Commits
+### `git tag <tag name> [<targetcommit nr.>] [-m "<tag message>"]`
+Erstellen von Tags (Message kann beschreiben für das Tag sein)
