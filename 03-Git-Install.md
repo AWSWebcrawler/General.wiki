@@ -23,7 +23,7 @@ Anschließend kann mit `git remote add <name> <url>` ein Remote-Repository in Gi
 `git clone <url / name> [<target folder>]` klont dann das Projekt in den gewünschten Ordner. Um einen anderen Branch zu klonen muss die variable `-b <branchname>` zum Befehl hinzugefügt werden. `git clone -b <branchname> <url/repository name> [<target folder>]`
 
 # Installation von Sourcetree (Git GUI) (Nur Windows und Mac OS)
-Bei Sourcetree handelt es sich um eine kostenlose Graphische Oberfläche für Git. Sie bietet hilfreiche Visualisierung der Aufzweigung und des Verlaufs von Branches und ermöglicht einen schnellen Überlick über geänderte Code-Zeilen der jeweiligen Commits. Ebenso ist die Nutzung von Git losgelöst von der Kommandozeile möglich, was für den Otto Normalverbraucher von Vorteil ist. 
+Bei Sourcetree handelt es sich um eine kostenlose grafische Oberfläche für Git. Sie bietet hilfreiche Visualisierung der Aufzweigung und des Verlaufs von Branches und ermöglicht einen schnellen Überlick über geänderte Code-Zeilen der jeweiligen Commits. Ebenso ist die Nutzung von Git losgelöst von der Kommandozeile möglich, was für den Otto Normalverbraucher von Vorteil ist. 
 
 Die Anwendung kann auf folgender Seite heruntergeladen werden. [https://www.sourcetreeapp.com/](https://www.sourcetreeapp.com/)
 
@@ -38,7 +38,7 @@ In meinem Fall war Git bereits auf meinem Rechner installiert, was vom Installat
 Wie auch schon auf der Kommandozeile muss man einen Namen und eine E-Mail konfigurieren, womit dann die Commits gekennzeichnet werden.
 ![2022-03-27_14h46_14](https://user-images.githubusercontent.com/102309432/160282107-bf2d236f-f402-4515-9d47-39cd695af141.png)
 
-Die Verbindung zu einem Remote Repository über SSH ist ein Weg um eine authentifizierte Verbindung für push und pull herzustellen. Bietet damit eine Alternative zur Authentifizierung über Username und Password (bzw. Personal access token). Ich habe bis jetzt nur Erfahrungen mit dem Github Access Token gemacht, also verzichte ich an dieser Stelle auf den SSH-Key.
+Die Verbindung zu einem Remote Repository über SSH ist ein Weg um eine authentifizierte Verbindung für push und pull herzustellen und bietet damit eine Alternative zur Authentifizierung über Username und Password (bzw. Personal access token). Ich habe bis jetzt nur Erfahrungen mit dem Github Access Token gemacht, also verzichte ich an dieser Stelle auf den SSH-Key.
 ![2022-03-27_14h46_30](https://user-images.githubusercontent.com/102309432/160282124-e5bce2d5-1768-485d-8206-7d7ddd8e8665.png)
 
 
@@ -49,7 +49,7 @@ Um ein Repository zu klonen ist es gut erstmal euren Github Account in Sourcetre
 ![2022-03-27_15h14_07](https://user-images.githubusercontent.com/102309432/160283357-892a6bfa-8cf6-4e0c-a44a-af75820401d8.png)
 ![2022-03-27_15h14_15](https://user-images.githubusercontent.com/102309432/160283371-11feaea3-6950-4ce8-b020-38008f32415f.png)
 ##  
-Mit verbundenem Account werden euch auch gleich eure eigenen Repos und auch die von euren Organisationen angezeigt. Von dort aus ist das Klonen nur noch eine paar einfache Klicks entfernt (siehe Bilder).
+Mit verbundenem Account werden euch auch gleich eure eigenen Repos und auch die von euren Organisationen angezeigt. Von dort aus ist das Klonen nur noch ein paar einfache Klicks entfernt (siehe Bilder).
 ![2022-03-27_15h14_52](https://user-images.githubusercontent.com/102309432/160283376-f1478f5b-8963-4c82-9065-78d7da6f1f97.png)
 ![2022-03-27_15h15_02](https://user-images.githubusercontent.com/102309432/160283378-32e63c18-b589-43c4-b252-520187d46db2.png)
 ![2022-03-27_15h16_16](https://user-images.githubusercontent.com/102309432/160283382-dbbabbb8-0065-4177-b507-1570bc954b18.png)
