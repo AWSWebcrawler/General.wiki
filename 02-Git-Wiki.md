@@ -51,10 +51,10 @@ Weitere Infos zu git log unter folgendem Link. [https://git-scm.com/book/de/v2/G
 Tags werden genutzt um einen bestimmten Zeitpunkt in der Versionshistorie zu kennzeichnen. Sie beschreiben den derzeitigen "Zustand" des Repositories. z.B. v1.7.3, v2.0.0
 Tags sollten nicht gelöscht oder geändert werden, da sonst die zeitliche Bedeutung verloren gehen könnte.
 ### `git tag`
-Anzeigen aller tags
+Anzeigen aller Tags
 ### `git show [-a] <tag>`
-Anzeigen einzelner tags und den damit markierten Commits. `-a` für annotierte tags (als eigenes Objekt gespeichert; enthalten Daten des Taggers).
+Anzeigen einzelner Tags und den damit markierten Commits. `-a` für annotierte Tags (als eigenes Objekt gespeichert; enthalten Daten des Taggers).
 ### `git tag <tag> [<targetcommit nr.>] [-m "<tag message>"]`
-Erstellen von tags für bestehende Commits. Message kann beschreibend für das tag sein.
+Erstellen von Tags für bestehende Commits. Message kann beschreibend für das Tag sein.
 ### `git checkout <tag>` 
-Repository mit Stand des tag Zeitpunkts wird angezeigt. ACHTUNG!!! Commits in diesem Zustand erfolgen losgelöst von Branches und HEAD. Will man auf Zustand eines Releases aufsetzen dann bestenfalls Branch erstellen. 
+Repository mit Stand des Tag Zeitpunkts wird angezeigt. ACHTUNG!!! Commits in diesem Zustand erfolgen losgelöst von Branches und HEAD. Will man auf Zustand eines Releases aufsetzen dann bestenfalls Branch erstellen. 
