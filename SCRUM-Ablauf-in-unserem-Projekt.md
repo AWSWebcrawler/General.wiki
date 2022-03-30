@@ -5,9 +5,9 @@
 
 
 - ### Donnerstags:
-  - Variante 1 (Präsenz): Start/ Ende eines Sprints
+  - Erste Sprintwoche (Präsenz): Start/ Ende eines Sprints
     - Sprint Planning I +II, Product Backlog Refinement und Retro/ Review
-  - Variante 2 (Online): Während eines Sprints
+  - Zweite Sprintwoche (Online): Während eines Sprints
     - Stand Up Meeting, Hilfe bei Problemen und evtl. Präsentationen
 
 - ### Dienstags 16:00:
@@ -25,6 +25,8 @@ Entweder in einer großen Gruppe oder in mehreren kleinen
   - Ist ein Präsenz Termin für die abschließenden Präsentationen
 
 ## Sprints beispielhaf dargestellt
+
+Eine zusammenhängende Farbe = ein Sprint
 
 ![grafik](https://user-images.githubusercontent.com/102309364/160896538-c137efd6-f450-43c7-add7-0ee0c07afd23.png)
 
