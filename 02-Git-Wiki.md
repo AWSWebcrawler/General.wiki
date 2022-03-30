@@ -44,8 +44,8 @@ Verwirft Änderungen an der Datei seit der letzten Version
 ### `git log [-p]`
 Anzeige der im Repository vorgenommenen Commits. Mit `-p` wird auch angezeigt welche Zeilen genau geändert wurden. 
 ### `git log --oneline --graph`
-Variante von `git log` bei welcher der Verlauf der der Branches graphisch aufgezeigt wird.
-Weitere Infos zu git log unter folgendem Link. [https://git-scm.com/book/de/v2/Git-Grundlagen-Anzeigen-der-Commit-Historie](https://git-scm.com/book/de/v2/Git-Grundlagen-Anzeigen-der-Commit-Historie)
+Variante von `git log` bei der der Verlauf der der Branches grafisch aufgezeigt wird.
+Weitere Infos zu git log unter folgendem [Link](https://git-scm.com/book/de/v2/Git-Grundlagen-Anzeigen-der-Commit-Historie).
 
 # Was ist ein Git-Tag?
 Tags werden genutzt um einen bestimmten Zeitpunkt in der Versionshistorie zu kennzeichnen. Sie beschreiben den derzeitigen "Zustand" des Repositories. z.B. v1.7.3 oder v2.0.0
