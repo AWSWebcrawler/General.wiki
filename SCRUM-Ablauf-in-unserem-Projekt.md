@@ -2,6 +2,7 @@
 
 
 ## Sprint Dauer: 2 Wochen
+- Sprints werden automatisch nach dem Ende eines vorgängers erstellt
 
 
 - ### Donnerstags:
