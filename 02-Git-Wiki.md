@@ -47,7 +47,7 @@ Anzeige der im Repository vorgenommenen Commits. Mit `-p` wird auch angezeigt we
 Variante von `git log` bei welcher der Verlauf der der Branches graphisch aufgezeigt wird.
 Weitere Infos zu git log unter folgendem Link. [https://git-scm.com/book/de/v2/Git-Grundlagen-Anzeigen-der-Commit-Historie](https://git-scm.com/book/de/v2/Git-Grundlagen-Anzeigen-der-Commit-Historie)
 
-# Was ist ein Git-tag?
+# Was ist ein Git-Tag?
 Tags werden genutzt um einen bestimmten Zeitpunkt in der Versionshistorie zu kennzeichnen. Beschreiben den derzeitigen "Zustand" des Repositories. z.B. v1.7.3, v2.0.0
 Tags sollten nicht gelöscht oder geändert werden, da sonst die zeitliche Bedeutung verloren gehen könnte.
 ### `git tag`
