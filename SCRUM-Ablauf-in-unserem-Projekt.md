@@ -9,7 +9,7 @@
     - Sprint Planning I +II, Product Backlog Refinement und Retro/ Review
   - Variante 2: Während eines Sprints
     - Stand Up Meeting, Hilfe bei Problemen und evtl. Präsentationen
-- ### Dienstags
+- ### Dienstags:
   - Stand Up Meeting: 
     - Fragen und Probleme und aktuellen Stand abfragen  
 
