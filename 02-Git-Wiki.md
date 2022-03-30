@@ -22,7 +22,7 @@ Klont das gewünschte Projekt aus dem Link bzw. hinterlegten Alias und legt es l
 ### `git status `
 Zeigt Dateien an, die seit der letzten Version geändert wurden
 ### `git add <file name>`
-Legt alle Dateien, die seit der letzten Version geändert wurden, in den Index ab, von dem aus dann der Commit (also die Dateiaktualisierung) durchgeführt wird
+Legt alle Dateien, die seit der letzten Version geändert wurden, in den Index ab (=> auch  "staged files" genannt), von dem aus dann der Commit (also die Dateiaktualisierung) durchgeführt wird
 ### `git commit -m <commit message>`
 Führt den Commit lokal anhand der Dateien im Index mit der gewünschten Nachricht durch
 ### `git push [<server name> \<branch name>]`
