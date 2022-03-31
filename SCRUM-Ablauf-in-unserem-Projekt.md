@@ -7,7 +7,7 @@
 
 - ### Donnerstags:
   - Erste Sprintwoche (Präsenz): Start/ Ende eines Sprints
-    - Estimation Meeting, Sprint Planning I +II und Review/Retro
+    - Estimation Meeting, Sprint Planning I+II und Review/Retro
   - Zweite Sprintwoche (Online): Während eines Sprints
     - Stand Up Meeting, Hilfe bei Problemen und evtl. Präsentationen
 
