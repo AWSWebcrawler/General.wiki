@@ -13,7 +13,7 @@ Git ist ein weit verbreitetes Open-Source-Tool zur Versionierung von Software.
 ![](https://cbea.ms/content/images/size/w2000/2021/01/git_commit_2x.png)
 
 * Commit Messages sollten etwa 1-2 Sätze mit ca. 50 Zeichen umfassen und kurz und knapp erläutern, was getan wurde
-* Zu Beginn sollte die Github-Issuenummer stehen (z.B. Issue #8)
+* Zu Beginn sollte die Github-Issuenummer stehen (z.B. "Issue #8")
 * Commit Messages werden auf Deutsch verfasst
 
 # Was sind gängige Git-Befehle?
