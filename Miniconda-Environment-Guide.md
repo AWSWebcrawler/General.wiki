@@ -1,7 +1,7 @@
 Downloadlink: [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
 
 # Was ist Conda(MiniConda)
-Conda ist ein sprachunabhängiger und plattformübergreifender Paketmanager der standardmäßig mit der Python-Distribution Anaconda ausgeliefert wird. Bei Miniconda handelt es sich um eine minimal Installation von conda. Paketmanager kümmern sich um Installieren, Aktualisieren und Entfernen von Bibliotheken von Drittanbietern. Eine Besonderheit an Conda ist, dass sich damit auch virtuelle Umgebungen für Anwendungen verwalten lassen. Das ist besonders hilfreich wenn für eine Anwendung bestimmte Versionsabhängigkeiten zu Bibliotheken bestehen, da man einfach eine dedizierte Ablaufumgebung mit passenden Versionen bereitstellen kann.   
+Conda ist ein sprachunabhängiger und plattformübergreifender Paketmanager der standardmäßig mit der Python-Distribution Anaconda ausgeliefert wird. Bei Miniconda handelt es sich um eine minimal Installation von Conda. Paketmanager kümmern sich um Installieren, Aktualisieren und Entfernen von Bibliotheken von Drittanbietern. Eine Besonderheit an Conda ist, dass sich damit auch virtuelle Umgebungen für Anwendungen verwalten lassen. Das ist besonders hilfreich wenn für eine Anwendung bestimmte Versionsabhängigkeiten zu Bibliotheken bestehen, da man einfach eine dedizierte Ablaufumgebung mit passenden Versionen bereitstellen kann.   
 
 ## Environment erstellen: 
 `conda create --name <environment name> <program name>`
