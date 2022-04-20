@@ -23,7 +23,9 @@
 - Eine Richtlinie ist ein Objekt in AWS, das, wenn es einer Identität oder Ressource zugeordnet wird, deren Berechtigungen definiert, einzelne Funktionen 
   und Ressourcen zu nutzen.
 ![image](https://user-images.githubusercontent.com/82718586/164256140-7c90ec67-66f4-4329-a59b-e3c597845661.png)
-- Sid: Name der Richtlinie - Effect: Zugriff erlauben (Allow) oder verweigern (Deny) - Action: Definiert, welche Funktion erlaubt wird.
+- Sid: Name der Richtlinie
+- Effect: Zugriff erlauben (Allow) oder verweigern (Deny)
+- Action: Definiert, welche Funktion erlaubt wird.
 
 ## IAM-Role
 - Eine IAM-Rolle ist eine IAM-Identität, die mit bestimmten Berechtigungen erstellt werden kann. 
