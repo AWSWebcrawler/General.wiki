@@ -2,6 +2,8 @@
 - AWS Identity and Access Management (IAM) ist ein Webservice, der dabei hilft, den Zugriff auf AWS-Ressourcen zu steuern.
 - IAM wird verwendet, um zu steuern, wer authentifiziert (angemeldet) und autorisiert (Berechtigungen besitzt) ist, Ressourcen zu nutzen.
 - Bei Neuerstellung eines AWS-Kontos enthält es zunächst nur eine einzelne Anmeldeidentität (Stammbenutzer), die über Vollzugriff auf sämtliche AWS-Services und -Ressourcen im Konto verfügt. Dieser soll jedoch nur selten verwendet werden.
+![image](https://user-images.githubusercontent.com/82718586/164262968-6ea18e70-7c04-414a-b21a-9428510a7ffa.png)
+
 
 ## IAM-Benutzer
 - Ein IAM-Benutzer besteht aus einem Namen und einer Anmeldeinformation
