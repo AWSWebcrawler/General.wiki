@@ -1,0 +1,1 @@
+In dem Wiki-Abschnitt **03 Git Versionsverwaltung** wird der projektinterne Umgang mit dem Tool Git als festgelegtes Versionsverwaltungstool erklärt.
