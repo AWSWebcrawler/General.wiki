@@ -1,0 +1,1 @@
+In dem Wiki-Abschnitt **02 Allgemeine Projektregeln** werden projektübergreifende Themen gesammelt.
