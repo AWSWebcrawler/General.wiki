@@ -4,5 +4,5 @@
 * [02b - How to use ZenHub](https://github.com/AWSWebcrawler/General/wiki/02b-How-to-use-ZenHub)
 * [02c - Issue Creation Rules](https://github.com/AWSWebcrawler/General/wiki/02c-Issue-creation-Rules)
 * [02d - Coding Rules](https://github.com/AWSWebcrawler/General/wiki/02d-Coding-Rules)
-* [02e](https://github.com/AWSWebcrawler/General/wiki/02e-THI-PowerPoint-Template) <br>
+* [02e - THI PowerPoint Template](https://github.com/AWSWebcrawler/General/wiki/02e-THI-PowerPoint-Template) <br>
 [03 Git-Versionsverwaltung](https://github.com/AWSWebcrawler/General/wiki/03-Git-Versionsverwaltung)
