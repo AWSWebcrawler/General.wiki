@@ -65,8 +65,7 @@ Verweis auf Amazon-Doku:
 * https://docs.aws.amazon.com/sns/?id=docs_gateway
 * https://aws.amazon.com/de/sns/
 
-
-`## AWS IAM`
+## AWS IAM
 AWS Identity and Access Management Documentation ist ein Web-Service, der den Zugang zu AWS regelt. Hierrüber kann festgelegt werden, wer auf welche Services und Ressourcen unter welchen Bedingungen zugreifen darf.
 Verweis auf Amazon-Doku:
 * https://docs.aws.amazon.com/iam/?id=docs_gateway
