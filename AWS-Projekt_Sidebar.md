@@ -12,5 +12,4 @@
 - [04a - Miniconda Environment Guide](https://github.com/AWSWebcrawler/General/wiki/04a-Miniconda-Environment-Guide)
 ### [05 Amazon Web Services (AWS)](https://github.com/AWSWebcrawler/General/wiki/05-Amazon-Web-Services)
 - [05a - Identity and Access Management](https://github.com/AWSWebcrawler/General/wiki/05a-Identity-and-Access-Management)
-
-### [06 AWS Architektur](https://github.com/AWSWebcrawler/General/wiki/06-AWS-Architektur)
+- [05b AWS Architektur]https://github.com/AWSWebcrawler/General/wiki/05b-AWS-Architektur)
