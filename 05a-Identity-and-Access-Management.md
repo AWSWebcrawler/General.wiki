@@ -11,7 +11,8 @@
 - Bei Anlage ohne Berechtigungen
 - Dem Benutzer können individuell Berechtigungen zugeordnet werden
 - Bei der Useranlage erstellt IAM einen Anzeigenamen
-- Amazon Ressourcenname (ARN) => identifiziert User eindeutig im gesamten AWS System Eindeutige ID => wird nur zurückgegeben (z.B. bei APIs oder Windows Powershell)
+- Amazon Ressourcenname (ARN) => identifiziert User eindeutig im gesamten AWS System 
+- Eindeutige ID => wird nur zurückgegeben (z.B. bei APIs oder Windows Powershell)
 
 ## IAM-Group
 - Eine IAM-Gruppe ist eine Auswahl von IAM-Benutzern
