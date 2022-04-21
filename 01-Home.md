@@ -1,5 +1,3 @@
-Willkommen im Projektwiki!
-
 ## Unsere Projekttermine:
 
 |                                        |     **Donnerstag**    |                                   **Inhalt**                                  | **Format** |
