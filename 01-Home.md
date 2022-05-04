@@ -9,7 +9,7 @@
 |                                        | 12.04.2022 (Dienstag) |       Sprintwechsel mit Estimation Meeting und Planning Meeting 1 und 2       |   Online   |
 | **Sprint 2 (21.04.2022 - 04.05.2022)** |       21.04.2022      |        Sprint Review/Retrospektive und Estimation Meeting, Planning 1/2       |   Präsenz  |
 |                                        |       28.04.2022      |                                Stand-up Meeting                               |   Online   |
-| **Sprint 3 (05.05.2022 - 18.05.2022)** |       05.05.2022      |        Sprint Review/Retrospektive und Estimation Meeting, Planning 1/2       |   Präsenz  |
+| **Sprint 3 (05.05.2022 - 18.05.2022)** |       05.05.2022      |        Sprint Review/Retrospektive und Estimation Meeting, Planning 1/2       |   Online  |
 |                                        |       12.05.2022      |                                Stand-up Meeting                               |   Online   |
 | **Sprint 4 (19.05.2022 - 01.06.2022)** |       19.05.2022      |        Sprint Review/Retrospektive und Estimation Meeting, Planning 1/2       |   Präsenz  |
 |                                        |       26.05.2022      |                                Stand-up Meeting                               |   Online   |
