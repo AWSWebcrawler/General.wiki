@@ -10,11 +10,15 @@
 
 **Grundsätzlich halten wir uns an die PEP 8 Konventionen. Bei Unklarheiten, bitte [hier](https://peps.python.org/pep-0008/#naming-conventions) nachschauen.**
 
-# Docstrings:
 
-- Verwendung von `"""`
+# Docstrings:
+Damit unser Code auch in ferner Zukunft verständlich und wartbar bleibt wollen wir DocStrings benutzen.
+
+Diese werden bei allen _public modules_, _functions_, _classes_, und _methods _benutzt.
 
 ## Einzeilige Docstrings:
+- Verwendung von `"""`
+- Keine Leerzeilen vor oder nach Docstring
 
 ```
 def hello_world():
@@ -24,3 +28,15 @@ def hello_world():
 ```
 
 ## Mehrzeilige Docstrings
+```
+def complex(real=0.0, imag=0.0):
+    """Form a complex number.
+
+    Keyword arguments:
+    real -- the real part (default 0.0)
+    imag -- the imaginary part (default 0.0)
+    """
+    if imag == 0.0 and real == 0.0:
+        return complex_zero
+    ...
+```
