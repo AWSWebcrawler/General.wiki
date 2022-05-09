@@ -12,9 +12,8 @@
 
 # Docstrings:
 ## Einzeilige Docstrings:
-`def kos_root():
+`def example():
     """Return the pathname of the KOS root directory."""
-    global _kos_root
-    if _kos_root: return _kos_root
+
     ...`
 ## Mehrzeilige Docstrings
