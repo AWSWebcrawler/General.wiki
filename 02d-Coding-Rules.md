@@ -16,6 +16,9 @@ Damit unser Code auch in ferner Zukunft verständlich und wartbar bleibt wollen 
 
 Diese werden bei allen _public modules_, _functions_, _classes_, und _methods _benutzt.
 
+
+**Grundsätzlich halten wir uns an die PEP 257  Konventionen. Bei Unklarheiten, bitte [hier](https://peps.python.org/pep-0257/) 
+
 ## Einzeilige Docstrings:
 - Verwendung von `"""`
 - Keine Leerzeilen vor oder nach Docstring
