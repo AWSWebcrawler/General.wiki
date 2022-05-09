@@ -1,6 +1,6 @@
 # Zum Einrücken werden Tabs verwendet ... keine Leerzeichen. (ง'-')ง
 
-- # Naming Conventions zusammengefasst:
+- ## Naming Conventions zusammengefasst:
   - Package/Module Names: lowercase
   - Class Names: CapWords
   - Global Variable Names:: __all__
