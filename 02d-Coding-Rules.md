@@ -28,6 +28,8 @@ def hello_world():
 ```
 
 ## Mehrzeilige Docstrings
+- Nur nötig falls die Methoden so komplex sind, das einzeilige Docstrings nicht zur Erklärung ausreichen
+- Kurzbeschreibung in der ersten Zeile, dann eine Leerzeile und schließlich die genauere Beschreibung des Codes
 ```
 def complex(real=0.0, imag=0.0):
     """Form a complex number.
