@@ -1,6 +1,6 @@
 # Zum Einrücken werden Tabs verwendet ... keine Leerzeichen. (ง'-')ง
 
-## Naming Conventions zusammengefasst:
+# Naming Conventions:
   - Package/Module Names: lowercase
   - Class Names: CapWords
   - Global Variable Names:: __all__
@@ -9,3 +9,9 @@
   - Constants: MAX_OVERFLOW
 
 **Grundsätzlich halten wir uns an die PEP 8 Konventionen. Bei Unklarheiten, bitte [hier](https://peps.python.org/pep-0008/#naming-conventions) nachschauen.**
+
+# Docstrings:
+## Einzeilige Docstrings:
+`def  
+sd`
+## Mehrzeilige Docstrings
