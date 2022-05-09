@@ -12,7 +12,7 @@
 
 # Docstrings:
 
-- Verwendung von ´"""´
+- Verwendung von `"""`
 
 ## Einzeilige Docstrings:
 
