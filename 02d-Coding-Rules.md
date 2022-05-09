@@ -14,9 +14,8 @@
 
 ## Einzeilige Docstrings:
 
-```def example():
-
-"""Return the pathname of the KOS root directory."""
-...```
+def example():
+"""Example description what the code does."""
+...
 
 ## Mehrzeilige Docstrings
