@@ -12,12 +12,14 @@
 
 # Docstrings:
 
+- Verwendung von ´"""´
+
 ## Einzeilige Docstrings:
 
 ```
-def example():
+def hello_world():
     """Example description what the code does."""
-    print()
+    print('Hello, world!')
     ...
 ```
 
