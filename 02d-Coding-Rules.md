@@ -12,7 +12,7 @@
 
 # Docstrings:
 ## Einzeilige Docstrings:
-'''def example():
+```def example():
 """Return the pathname of the KOS root directory."""
-...'''
+...```
 ## Mehrzeilige Docstrings
