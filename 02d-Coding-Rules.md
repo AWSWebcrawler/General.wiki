@@ -16,7 +16,7 @@
 
 ```
 def example():
-Example description what the code does.
+"""Example description what the code does."""
 ...
 ```
 
