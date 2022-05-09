@@ -8,4 +8,4 @@
   - Private Variable Names: _lower_case_with_underscore
   - Constants: MAX_OVERFLOW
 
-Grundsätzlich halten wir uns an die PEP 8 Konventionen. Bei Unklarheiten, bitte [hier](https://peps.python.org/pep-0008/#naming-conventions) nachschauen
+### Grundsätzlich halten wir uns an die PEP 8 Konventionen. Bei Unklarheiten, bitte [hier](https://peps.python.org/pep-0008/#naming-conventions) nachschauen.
