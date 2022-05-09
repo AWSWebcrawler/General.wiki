@@ -11,8 +11,11 @@
 **Grundsätzlich halten wir uns an die PEP 8 Konventionen. Bei Unklarheiten, bitte [hier](https://peps.python.org/pep-0008/#naming-conventions) nachschauen.**
 
 # Docstrings:
+
 ## Einzeilige Docstrings:
+
 ```def example():
 """Return the pathname of the KOS root directory."""
 ...```
+
 ## Mehrzeilige Docstrings
