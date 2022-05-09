@@ -13,5 +13,7 @@
 # Docstrings:
 ## Einzeilige Docstrings:
 `def  
+
+
 sd`
 ## Mehrzeilige Docstrings
