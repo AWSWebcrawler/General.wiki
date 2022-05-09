@@ -14,8 +14,10 @@
 
 ## Einzeilige Docstrings:
 
+```
 def example():
 Example description what the code does.
 ...
+```
 
 ## Mehrzeilige Docstrings
