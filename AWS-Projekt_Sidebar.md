@@ -11,6 +11,7 @@
 - [03b - Git Wiki](https://github.com/AWSWebcrawler/General/wiki/03b-Git-Wiki)
 ### [04 Data Engineering](https://github.com/AWSWebcrawler/General/wiki/04-Data-Engineering)
 - [04a - Miniconda Environment Guide](https://github.com/AWSWebcrawler/General/wiki/04a-Miniconda-Environment-Guide)
+- [04b - How to log](https://github.com/AWSWebcrawler/General/wiki/04b---How-to-log)
 ### [05 Amazon Web Services (AWS)](https://github.com/AWSWebcrawler/General/wiki/05-Amazon-Web-Services)
 - [05a - Identity and Access Management](https://github.com/AWSWebcrawler/General/wiki/05a-Identity-and-Access-Management)
 - [05b - AWS Architektur](https://github.com/AWSWebcrawler/General/wiki/05b-AWS-Architektur)
