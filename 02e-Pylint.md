@@ -21,6 +21,22 @@ If you get an error "No module named item_factory.py (fatal)", you have to type 
 e.g. in my case:
 `pylint /Users/andreaheigl/git/webscraper/crawler/item_factory/item_factory.py`
 
+## How to use Pylint Plugin:
+
+Download Pylint from Pycharm Marketplace (Preferences -> Plugin -> Search for Pylint in Marketplace)
+
+Look up Path of Pylint installation: `which pylint`
+
+Copy Path
+
+Open Preferences -> Pylint, then add Path to "Path to Pylint executable", then add pylintrc path to "Path to pylintrc"
+
+You are now able to find Pylint in your views at the bottom.
+
+<img width="1254" alt="grafik" src="https://user-images.githubusercontent.com/81689945/169856653-9772760d-ccfb-4bd9-816b-63c6941ab1c2.png">
+
+
+
 
 ## Pylint output:
 
