@@ -23,7 +23,11 @@ e.g. in my case:
 
 ## How to use Pylint Plugin:
 
-Download Pylint from Pycharm Marketplace (Preferences -> Plugin -> Search for Pylint in Marketplace)
+Download Pylint from Pycharm Marketplace 
+
+(MacOS: Preferences -> Plugin -> Search for Pylint in Marketplace)
+
+(Windows: File -> settings -> Plugin -> Search for Pylint in Marketplace)
 
 Look up Path of Pylint installation: `which pylint`
 
