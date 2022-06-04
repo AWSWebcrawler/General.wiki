@@ -29,7 +29,7 @@ Download Pylint from Pycharm Marketplace
 
 (Windows: File -> settings -> Plugin -> Search for Pylint in Marketplace)
 
-Look up Path of Pylint installation: `which pylint`
+Look up Path of Pylint installation: `which pylint` or `where pylint`
 
 Copy Path
 
