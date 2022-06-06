@@ -1,0 +1,28 @@
+# Manuelles Deployment von Dockerimages nach AWS
+## Installation von Docker for Desktop
+Unter folgendem Link findet Ihr die Anleitung für die Installation von Docker für Windows:
+`[Docker Installation Guide](https://docs.docker.com/desktop/windows/install/)`
+## Voraussetzung für Docker
+Um Docker Desktop nutzen zu können, braucht Ihr noch ein WSL2 "Backend". Ich kann hier Ubuntu empfehlen. Ich habe mir dazu im Microsoft Store die Version 
+Ubuntu 20.04.4LTS heruntergeladen.
+Hier findet Ihr auch eine Anleitung zum Installieren von WSL:
+`https://docs.microsoft.com/en-us/windows/wsl/install`
+Manchmal installiert sich WSL1 statt WSL2, unter dem docs.microsoft.com Link findet ihr auch eine Anleitung wie ihr von Version 1 auf 2 upgraden könnt.
+Um zu Überprüfen welche Version ihr von WSL installiert habt, könnt "wsl -l -v" in der Windows Commandline eingeben, dort steht dann die aktuell genutzte Version.
+
+## Erste Schritte
+Nach der Installation startet ihr Docker, dort solltet ihr direkt ein "Get Started" Popup kriegen, dort werdet ihr durch ein kurzes Tutorial in Docker for Desktop eingeführt und werdet dadurch ein erstes Testimage bauen.
+
+## Klonen aus GIT, build und deploy des Image
+1. Schritt:
+Start von Ubuntu
+2. Schritt:
+Wechselt in einen Ordner eurer Wahl, z.B. "cd ~/images"
+3. Schritt:
+Hier klont ihr unser GIT "AWS Repo" rein. (https://github.com/AWSWebcrawler/ScraperDeploymentTest) - hier Verweise ich auf unsere GIT Anleitung wie man in der Commandline Repositorys klont.
+4. Schritt:
+Sobald das Klonen fertig ist, geht ihr in AWS -> Elastic Container Registry -> scraperdeploymenttest
+Rechts oben ist ein Button "View Push Commands".
+Ihr wechselt jetzt wieder in den Ordner, in den ihr das GIT geklont habt. Dort führt Ihr die Schritte aus, die euch unter "View Push Commands" angezeigt werden.
+
+Sobald Ihr diese Schritte durchlaufen habt, sollte ein neues Image in ECR/scraperdeploymenttest entstehen.
