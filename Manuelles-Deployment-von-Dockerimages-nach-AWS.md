@@ -17,12 +17,14 @@ Nach der Installation startet ihr Docker, dort solltet ihr direkt ein "Get Start
 
 ## Klonen aus GIT, build und deploy des Image
 1. Schritt:
-Start von Ubuntu
+Ubuntu starten
 2. Schritt:
-Wechselt in einen Ordner eurer Wahl, z.B. "cd ~/images"
+Docker Desktop starten
 3. Schritt:
-Hier klont ihr unser GIT "AWS Repo" rein. (https://github.com/AWSWebcrawler/ScraperDeploymentTest) - hier Verweise ich auf unsere GIT Anleitung wie man in der Commandline Repositorys klont.
+Wechselt in einen Ordner eurer Wahl, z.B. "cd ~/images"
 4. Schritt:
+Hier klont ihr unser GIT "AWS Repo" rein. (https://github.com/AWSWebcrawler/ScraperDeploymentTest) - hier Verweise ich auf unsere GIT Anleitung wie man in der Commandline Repositorys klont.
+5. Schritt:
 Sobald das Klonen fertig ist, geht ihr in AWS -> Elastic Container Registry -> scraperdeploymenttest
 Rechts oben ist ein Button "View Push Commands".
 Ihr wechselt jetzt wieder in den Ordner, in den ihr das GIT geklont habt. Dort führt Ihr die Schritte aus, die euch unter "View Push Commands" angezeigt werden.
