@@ -41,7 +41,7 @@ Eingabe Passwort: hier generiert ihr euch in GIT unter Settings -> ganz links un
 Wechsel in ~ (homedirectory) "cd ~" <br>
 Erstellen awsdir "mkdir awsdir" <br>
 Wechsel in awsdir "cd awsdir" <br>
-Hier folgende Befehle ausführen um AWS CLI herunterzuladen: <br> <br>
+Hier folgende Befehle nacheinander ausführen um die AWS CLI herunterzuladen: <br> <br>
 curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip" <br>
 unzip awscliv2.zip <br>
 sudo ./aws/install <br> <br>
