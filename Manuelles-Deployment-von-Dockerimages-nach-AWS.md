@@ -1,6 +1,8 @@
 # Manuelles Deployment von Dockerimages nach AWS
 
 ## Voraussetzung für Docker
+Euer PC muss Virtualisierung aktiviert haben. Dazu öffnet ihr den Taskamanager -> Leistung -> CPU -> rechts unten steht Virtualisierung. Falls dort "deaktiviert" steht, googelt bitte euer Mainboard und sucht euch an tutorial, wie ihr im BIOS die Virtualisierung aktivieren könnt. Da dieser Schritt höchst individuell ist, muss sich jeder von euch das Tutorial selber suchen.
+
 Um Docker Desktop nutzen zu können, braucht Ihr noch ein WSL2 "Backend". Ich kann hier Ubuntu empfehlen. Ich habe mir dazu im Microsoft Store die Version 
 Ubuntu 20.04.4LTS heruntergeladen.
 Hier findet Ihr auch eine Anleitung zum Installieren von WSL:
