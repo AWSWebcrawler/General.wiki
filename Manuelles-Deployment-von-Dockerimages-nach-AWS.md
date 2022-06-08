@@ -3,22 +3,22 @@
 ## Voraussetzung für Docker
 Euer PC muss Virtualisierung aktiviert haben. Dazu öffnet ihr den Taskamanager -> Leistung -> CPU -> rechts unten steht Virtualisierung. Falls dort "deaktiviert" steht, googelt bitte euer Mainboard und sucht euch ein Tutorial, wie ihr im BIOS die Virtualisierung aktivieren könnt. Da dieser Schritt höchst individuell ist, muss sich jeder von euch das Tutorial selber suchen.
 
-Um Docker Desktop nutzen zu können, braucht Ihr noch ein WSL2 "Backend". Ich kann hier Ubuntu empfehlen. Gebt einfach in die PowerShell oder CMD "wsl --install" ein und ihr werdet durch die Installation geleitet. Ubuntu wird gleich mitinstalliert.
+Um Docker Desktop nutzen zu können, braucht Ihr noch ein WSL2 "Backend". Ich kann hier Ubuntu empfehlen. Gebt einfach in eure bevorzugte command line "wsl --install" ein und ihr werdet durch die Installation geleitet. Ubuntu wird gleich mitinstalliert.
 Hier findet Ihr auch eine Anleitung zum Installieren von WSL:
 [WSL Install Guide](https://docs.microsoft.com/en-us/windows/wsl/install)
 
 Manchmal installiert sich WSL1 statt WSL2, unter [WSL Install Guide](https://docs.microsoft.com/en-us/windows/wsl/install) findet ihr auch eine Anleitung wie ihr von Version 1 auf 2 upgraden könnt.
-Um zu Überprüfen welche Version ihr von WSL installiert habt, könnt "wsl -l -v" in der Windows Commandline eingeben, dort steht dann die aktuell genutzte Version.
+Um zu überprüfen welche Version ihr von WSL installiert habt, könnt "wsl -l -v" in der Windows command line eingeben, dort steht dann die aktuell genutzte Version.
 
 ## Installation von Docker for Desktop
 Unter folgendem Link findet Ihr die Anleitung für die Installation von Docker für Windows:
 [Docker Install Guide](https://docs.docker.com/desktop/windows/install/)
-Beim ersten Ausführen der der heruntergeladenen Datei unbedingt den Hacken bei "Use WSL2 instead of Hyper-V" setzen! 
+Beim ersten Ausführen der der heruntergeladenen Datei unbedingt den Haken bei "Use WSL2 instead of Hyper-V" setzen! 
 
 ## Erste Schritte
 
 Nach der Installation startet ihr Docker, oben Rechts auf Settings -> Ressources -> Advanced -> Ubuntu aktivieren -> Apply and restart.
-Daraufhin schließt ihr die Settings,  im "Hauptmenü" seht ihr ein "Get Started" Button, hier werdet ihr durch ein kurzes Tutorial in Docker for Desktop eingeführt und werdet dadurch ein erstes Testimage bauen.
+Daraufhin schließt ihr die Settings,  im "Hauptmenü" seht ihr einen "Get Started" Button, hier werdet ihr durch ein kurzes Tutorial in Docker for Desktop eingeführt und werdet dadurch ein erstes Testimage bauen.
 
 ## Klonen aus GIT, build und deploy des Image
 
