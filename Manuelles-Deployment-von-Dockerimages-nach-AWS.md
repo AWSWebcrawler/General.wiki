@@ -31,9 +31,15 @@ Docker Desktop starten
 Wechselt in einen Ordner eurer Wahl, z.B. "cd ~/images"
 4. Schritt:
 Hier klont ihr unser GIT "AWS Repo" rein. (https://github.com/AWSWebcrawler/ScraperDeploymentTest) - hier Verweise ich auf unsere GIT Anleitung wie man in der Commandline Repositorys klont.
+in "~/images" führt ihr folgendes aus:
+git clone https://github.com/AWSWebcrawler/ScraperDeploymentTest
+Eingabe Username: \<euer GIT-Name>
+Eingabe Passwort: hier generiert ihr euch in GIT unter Settings -> ganz links unten Developer Settings -> einen neuen personal Access Token (einfach alles anhaken), diesen Token könnt ihr mittels Rechtsklick (nur 1x ausführen, da das Passwortfeld hidden ist) einfügen -> Enter
 5. Schritt:
 Sobald das Klonen fertig ist, geht ihr in AWS -> Elastic Container Registry -> scraperdeploymenttest
 Rechts oben ist ein Button "View Push Commands".
 Ihr wechselt jetzt wieder in den Ordner, in den ihr das GIT geklont habt. Dort führt Ihr die Schritte aus, die euch unter "View Push Commands" angezeigt werden.
+
+Bei jeder Codeänderung müsst ihr diese natürlich wieder in euer lokales Repository klonen und dann ab Schritt 5 weitermachen. 
 
 Sobald Ihr diese Schritte durchlaufen habt, sollte ein neues Image in ECR/scraperdeploymenttest entstehen.
