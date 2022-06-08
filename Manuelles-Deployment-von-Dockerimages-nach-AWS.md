@@ -18,7 +18,6 @@ Beim ersten Ausführen der der heruntergeladenen Datei unbedingt den Hacken bei 
 
 ## Erste Schritte
 
-
 Nach der Installation startet ihr Docker, oben Rechts auf Settings -> Ressources -> Advanced -> Ubuntu aktivieren -> Apply and restart.
 Daraufhin schließt ihr die Settings,  im "Hauptmenü" seht ihr ein "Get Started" Button, hier werdet ihr durch ein kurzes Tutorial in Docker for Desktop eingeführt und werdet dadurch ein erstes Testimage bauen.
 
