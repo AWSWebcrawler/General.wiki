@@ -22,35 +22,35 @@ Nach der Installation startet ihr Docker, oben Rechts auf Settings -> Ressources
 Daraufhin schließt ihr die Settings,  im "Hauptmenü" seht ihr ein "Get Started" Button, hier werdet ihr durch ein kurzes Tutorial in Docker for Desktop eingeführt und werdet dadurch ein erstes Testimage bauen.
 
 ## Klonen aus GIT, build und deploy des Image
-1. Schritt:
+1. Schritt: <br>
 Ubuntu starten
-2. Schritt:
+2. Schritt: <br>
 Docker Desktop starten
-3. Schritt:
+3. Schritt: <br>
 Wechselt in ~ (homedirectory) mittels "cd ~", dort "mkdir images" ausführen, somit erstellt ihr in ~ ein Directory "images". dann "cd ~/images" um in den neuen Ordner zu wechseln. 
-4. Schritt:
-Hier klont ihr unser GIT "AWS Repo" rein. (https://github.com/AWSWebcrawler/ScraperDeploymentTest) - hier Verweise ich auf unsere GIT Anleitung wie man in der Commandline Repositorys klont.
-in "~/images" führt ihr folgendes aus:
-git clone https://github.com/AWSWebcrawler/ScraperDeploymentTest
-Eingabe Username: \<euer GIT-Name>
+4. Schritt: <br>
+Hier klont ihr unser GIT "AWS Repo" rein. (https://github.com/AWSWebcrawler/ScraperDeploymentTest) - hier Verweise ich auf unsere GIT Anleitung wie man in der Commandline Repositorys klont. <br>
+in "~/images" führt ihr folgendes aus: <br>
+git clone https://github.com/AWSWebcrawler/ScraperDeploymentTest <br>
+Eingabe Username: \<euer GIT-Name> <br>
 Eingabe Passwort: hier generiert ihr euch in GIT unter Settings -> ganz links unten Developer Settings -> einen neuen personal Access Token (einfach alles anhaken), diesen Token könnt ihr mittels Rechtsklick (nur 1x ausführen, da das Passwortfeld hidden ist) einfügen -> Enter
 
-5. Schritt:
-Wechsel in ~ "cd ~"
-Erstellen awsdir "mkdir awsdir"
-Wechsel in awsdir "cd awsdir"
-Hier folgende Befehle ausführen um AWS CLI herunterzuladen:
+5. Schritt: <br>
+Wechsel in ~ "cd ~" <br>
+Erstellen awsdir "mkdir awsdir" <br>
+Wechsel in awsdir "cd awsdir" <br>
+Hier folgende Befehle ausführen um AWS CLI herunterzuladen: <br>
 
-curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
-unzip awscliv2.zip
-sudo ./aws/install
+curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip" <br>
+unzip awscliv2.zip <br>
+sudo ./aws/install <br>
 
-Um jetzt eure Logindaten zu hinterlegen "aws configure" ausführen.
-(steht alles in der "new_user_credentials.csv" die uns Philipp in Keybase hinterlegt hat - nutzt bitte wieder nur eure Daten!)
-- Aws Access Key einfügen
-- Secret Access Key einfügen
-- "eu-central-1" einfügen
-- einfach Enter zum überspringen drücken
+Um jetzt eure Logindaten zu hinterlegen "aws configure" ausführen. <br>
+(steht alles in der "new_user_credentials.csv" die uns Philipp in Keybase hinterlegt hat - nutzt bitte wieder nur eure Daten!) <br>
+- Aws Access Key einfügen <br>
+- Secret Access Key einfügen <br>
+- "eu-central-1" einfügen <br>
+- einfach Enter zum überspringen drücken <br>
 
 6. Schritt:
 Sobald ihr die Schritte durchgeführt habt, geht ihr in AWS -> Elastic Container Registry -> scraperdeploymenttest
