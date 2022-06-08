@@ -43,8 +43,7 @@ Wechsel in awsdir "cd awsdir" <br>
 Hier folgende Befehle ausführen um AWS CLI herunterzuladen: <br> <br>
 curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip" <br>
 unzip awscliv2.zip <br>
-sudo ./aws/install <br>
-
+sudo ./aws/install <br> <br>
 Um jetzt eure Logindaten zu hinterlegen "aws configure" ausführen. <br>
 (steht alles in der "new_user_credentials.csv" die uns Philipp in Keybase hinterlegt hat - nutzt bitte wieder nur eure Daten!) <br>
 - Aws Access Key einfügen <br>
