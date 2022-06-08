@@ -1,7 +1,4 @@
 # Manuelles Deployment von Dockerimages nach AWS
-## Installation von Docker for Desktop
-Unter folgendem Link findet Ihr die Anleitung für die Installation von Docker für Windows:
-[Docker Install Guide](https://docs.docker.com/desktop/windows/install/)
 
 ## Voraussetzung für Docker
 Um Docker Desktop nutzen zu können, braucht Ihr noch ein WSL2 "Backend". Ich kann hier Ubuntu empfehlen. Ich habe mir dazu im Microsoft Store die Version 
@@ -11,6 +8,10 @@ Hier findet Ihr auch eine Anleitung zum Installieren von WSL:
 
 Manchmal installiert sich WSL1 statt WSL2, unter dem docs.microsoft.com Link findet ihr auch eine Anleitung wie ihr von Version 1 auf 2 upgraden könnt.
 Um zu Überprüfen welche Version ihr von WSL installiert habt, könnt "wsl -l -v" in der Windows Commandline eingeben, dort steht dann die aktuell genutzte Version.
+
+## Installation von Docker for Desktop
+Unter folgendem Link findet Ihr die Anleitung für die Installation von Docker für Windows:
+[Docker Install Guide](https://docs.docker.com/desktop/windows/install/)
 
 ## Erste Schritte
 Nach der Installation startet ihr Docker, dort solltet ihr direkt ein "Get Started" Popup kriegen, dort werdet ihr durch ein kurzes Tutorial in Docker for Desktop eingeführt und werdet dadurch ein erstes Testimage bauen.
