@@ -37,7 +37,7 @@ Eingabe Username: \<euer GIT-Name> <br>
 Eingabe Passwort: hier generiert ihr euch in GIT unter Settings -> ganz links unten Developer Settings -> einen neuen personal Access Token (einfach alles anhaken), diesen Token könnt ihr mittels Rechtsklick (nur 1x ausführen, da das Passwortfeld hidden ist) einfügen -> Enter
 
 5. Schritt: <br>
-Wechsel in ~ "cd ~" <br>
+Wechsel in ~ (homedirectory) "cd ~" <br>
 Erstellen awsdir "mkdir awsdir" <br>
 Wechsel in awsdir "cd awsdir" <br>
 Hier folgende Befehle ausführen um AWS CLI herunterzuladen: <br> <br>
