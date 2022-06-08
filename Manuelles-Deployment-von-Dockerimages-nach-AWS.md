@@ -17,7 +17,10 @@ Unter folgendem Link findet Ihr die Anleitung für die Installation von Docker f
 Beim ersten Ausführen der der heruntergeladenen Datei unbedingt den Hacken bei "Use WSL2 instead of Hyper-V" setzen! 
 
 ## Erste Schritte
-Nach der Installation startet ihr Docker, dort solltet ihr direkt ein "Get Started" Popup kriegen, dort werdet ihr durch ein kurzes Tutorial in Docker for Desktop eingeführt und werdet dadurch ein erstes Testimage bauen.
+
+
+Nach der Installation startet ihr Docker, oben Rechts auf Settings -> Ressources -> Advanced -> Ubuntu aktivieren -> Apply and restart.
+Daraufhin schließt ihr die Settings,  im "Hauptmenü" seht ihr ein "Get Started" Button, hier werdet ihr durch ein kurzes Tutorial in Docker for Desktop eingeführt und werdet dadurch ein erstes Testimage bauen.
 
 ## Klonen aus GIT, build und deploy des Image
 1. Schritt:
