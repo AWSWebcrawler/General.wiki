@@ -28,7 +28,7 @@ Ubuntu starten
 2. Schritt:
 Docker Desktop starten
 3. Schritt:
-Wechselt in einen Ordner eurer Wahl, z.B. "cd ~/images"
+Wechselt in ~ (homedirectory) mittels "cd ~", dort "mkdir images" ausführen, somit erstellt ihr in ~ ein Directory "images". dann "cd ~/images" um in den neuen Ordner zu wechseln. 
 4. Schritt:
 Hier klont ihr unser GIT "AWS Repo" rein. (https://github.com/AWSWebcrawler/ScraperDeploymentTest) - hier Verweise ich auf unsere GIT Anleitung wie man in der Commandline Repositorys klont.
 in "~/images" führt ihr folgendes aus:
