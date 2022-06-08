@@ -48,10 +48,10 @@ sudo ./aws/install
 
 Um jetzt eure Logindaten zu hinterlegen "aws configure" ausführen.
 (steht alles in der "new_user_credentials.csv" die uns Philipp in Keybase hinterlegt hat - nutzt bitte wieder nur eure Daten!)
-1. AWS ACCES KEY einfügen
-2. Secret Access Key einfügen
-3. "eu-central-1" einfügen
-4. einfach Enter zum überspringen drücken
+- AWS ACCES KEY einfügen
+- Secret Access Key einfügen
+- "eu-central-1" einfügen
+- einfach Enter zum überspringen drücken
 
 6. Schritt:
 Sobald ihr die Schritte durchgeführt habt, geht ihr in AWS -> Elastic Container Registry -> scraperdeploymenttest
