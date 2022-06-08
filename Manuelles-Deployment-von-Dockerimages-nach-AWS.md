@@ -3,7 +3,7 @@
 ## Voraussetzung für Docker
 Euer PC muss Virtualisierung aktiviert haben. Dazu öffnet ihr den Taskamanager -> Leistung -> CPU -> rechts unten steht Virtualisierung. Falls dort "deaktiviert" steht, googelt bitte euer Mainboard und sucht euch ein Tutorial, wie ihr im BIOS die Virtualisierung aktivieren könnt. Da dieser Schritt höchst individuell ist, muss sich jeder von euch das Tutorial selber suchen.
 
-Um Docker Desktop nutzen zu können, braucht Ihr noch ein WSL2 "Backend". Ich kann hier Ubuntu empfehlen. Gebt einfach in eure bevorzugte command line "wsl --install" ein und ihr werdet durch die Installation geleitet. Ubuntu wird gleich mitinstalliert.
+Um Docker for Desktop nutzen zu können, braucht Ihr noch ein WSL2 "Backend". Ich kann hier Ubuntu empfehlen. Gebt einfach in eure bevorzugte command line "wsl --install" ein und ihr werdet durch die Installation geleitet. Ubuntu wird gleich mitinstalliert.
 Hier findet Ihr auch eine Anleitung zum Installieren von WSL:
 [WSL Install Guide](https://docs.microsoft.com/en-us/windows/wsl/install)
 
