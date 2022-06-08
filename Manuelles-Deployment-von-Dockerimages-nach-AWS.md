@@ -47,7 +47,7 @@ unzip awscliv2.zip <br>
 sudo ./aws/install <br> <br>
 Um jetzt eure Logindaten zu hinterlegen "aws configure" ausführen. <br>
 (steht alles in der "new_user_credentials.csv" die uns Philipp in Keybase hinterlegt hat - nutzt bitte wieder nur eure Daten!) <br>
-- Aws Access Key einfügen <br>
+- AWS Access Key einfügen <br>
 - Secret Access Key einfügen <br>
 - "eu-central-1" einfügen <br>
 - einfach Enter zum überspringen drücken <br>
