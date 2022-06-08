@@ -35,11 +35,29 @@ in "~/images" führt ihr folgendes aus:
 git clone https://github.com/AWSWebcrawler/ScraperDeploymentTest
 Eingabe Username: \<euer GIT-Name>
 Eingabe Passwort: hier generiert ihr euch in GIT unter Settings -> ganz links unten Developer Settings -> einen neuen personal Access Token (einfach alles anhaken), diesen Token könnt ihr mittels Rechtsklick (nur 1x ausführen, da das Passwortfeld hidden ist) einfügen -> Enter
+
 5. Schritt:
-Sobald das Klonen fertig ist, geht ihr in AWS -> Elastic Container Registry -> scraperdeploymenttest
+Wechsel in ~ "cd ~"
+Erstellen awsdir "mkdir awsdir"
+Wechsel in awsdir "cd awsdir"
+Hier folgende Befehle ausführen um AWS CLI herunterzuladen:
+
+curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+unzip awscliv2.zip
+sudo ./aws/install
+
+Um jetzt eure Logindaten zu hinterlegen "aws configure" ausführen.
+(steht alles in der "new_user_credentials.csv" die uns Philipp in Keybase hinterlegt hat - nutzt bitte wieder nur eure Daten!)
+1. AWS ACCES KEY einfügen
+2. Secret Access Key einfügen
+3. "eu-central-1" einfügen
+4. einfach Enter zum überspringen drücken
+
+6. Schritt:
+Sobald ihr die Schritte durchgeführt habt, geht ihr in AWS -> Elastic Container Registry -> scraperdeploymenttest
 Rechts oben ist ein Button "View Push Commands".
 Ihr wechselt jetzt wieder in den Ordner, in den ihr das GIT geklont habt. Dort führt Ihr die Schritte aus, die euch unter "View Push Commands" angezeigt werden.
 
-Bei jeder Codeänderung müsst ihr diese natürlich wieder in euer lokales Repository klonen und dann ab Schritt 5 weitermachen. 
+Bei jeder Codeänderung müsst ihr diese natürlich wieder in euer lokales Repository klonen und dann ab Schritt 6 weitermachen. 
 
 Sobald Ihr diese Schritte durchlaufen habt, sollte ein neues Image in ECR/scraperdeploymenttest entstehen.
