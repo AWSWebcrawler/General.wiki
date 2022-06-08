@@ -47,7 +47,7 @@ sudo ./aws/install
 
 Um jetzt eure Logindaten zu hinterlegen "aws configure" ausführen.
 (steht alles in der "new_user_credentials.csv" die uns Philipp in Keybase hinterlegt hat - nutzt bitte wieder nur eure Daten!)
-- AWS ACCES KEY einfügen
+- Aws Access Key einfügen
 - Secret Access Key einfügen
 - "eu-central-1" einfügen
 - einfach Enter zum überspringen drücken
