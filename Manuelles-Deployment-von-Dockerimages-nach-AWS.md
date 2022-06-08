@@ -22,6 +22,7 @@ Nach der Installation startet ihr Docker, oben Rechts auf Settings -> Ressources
 Daraufhin schließt ihr die Settings,  im "Hauptmenü" seht ihr ein "Get Started" Button, hier werdet ihr durch ein kurzes Tutorial in Docker for Desktop eingeführt und werdet dadurch ein erstes Testimage bauen.
 
 ## Klonen aus GIT, build und deploy des Image
+
 1. Schritt: <br>
 Ubuntu starten
 2. Schritt: <br>
@@ -39,8 +40,7 @@ Eingabe Passwort: hier generiert ihr euch in GIT unter Settings -> ganz links un
 Wechsel in ~ "cd ~" <br>
 Erstellen awsdir "mkdir awsdir" <br>
 Wechsel in awsdir "cd awsdir" <br>
-Hier folgende Befehle ausführen um AWS CLI herunterzuladen: <br>
-
+Hier folgende Befehle ausführen um AWS CLI herunterzuladen: <br> <br>
 curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip" <br>
 unzip awscliv2.zip <br>
 sudo ./aws/install <br>
