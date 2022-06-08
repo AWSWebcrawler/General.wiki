@@ -14,6 +14,7 @@ Um zu Überprüfen welche Version ihr von WSL installiert habt, könnt "wsl -l -
 ## Installation von Docker for Desktop
 Unter folgendem Link findet Ihr die Anleitung für die Installation von Docker für Windows:
 [Docker Install Guide](https://docs.docker.com/desktop/windows/install/)
+Beim ersten Ausführen der der heruntergeladenen Datei unbedingt den Hacken bei "Use WSL2 instead of Hyper-V" setzen! 
 
 ## Erste Schritte
 Nach der Installation startet ihr Docker, dort solltet ihr direkt ein "Get Started" Popup kriegen, dort werdet ihr durch ein kurzes Tutorial in Docker for Desktop eingeführt und werdet dadurch ein erstes Testimage bauen.
