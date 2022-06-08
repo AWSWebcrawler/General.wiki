@@ -57,6 +57,6 @@ Sobald ihr die Schritte durchgeführt habt, geht ihr in AWS -> Elastic Container
 Rechts oben ist ein Button "View Push Commands".
 Ihr wechselt jetzt wieder in den Ordner, in den ihr das GIT geklont habt. Dort führt Ihr die Schritte aus, die euch unter "View Push Commands" angezeigt werden.
 
-**Bei jeder Codeänderung müsst ihr diese natürlich wieder in euer lokales Repository klonen und dann ab Schritt 6 weitermachen. **
+**Bei jeder Codeänderung müsst ihr diese natürlich wieder in euer lokales Repository klonen und dann ab Schritt 6 weitermachen.**
 
 Sobald Ihr diese Schritte durchlaufen habt, sollte ein neues Image in ECR/scraperdeploymenttest entstehen.
