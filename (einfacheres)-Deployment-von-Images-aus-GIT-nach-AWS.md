@@ -1,4 +1,5 @@
 # Einfacheres Tutorial zum Builden und Deployen unserer Applikation aus GIT nach AWS
+Es wird der Code aus unserem privaten AWS Engineering Repo genommen, dahin müssten die Änderungen übernommen werden (hat bisher Matthias W. gemacht, ggf. mit ihm absprechen) Link zum Repo: https://github.com/AWSWebcrawler/ScraperDeploymentTest
 ## Build des Image + Ablage in ECR
 1. AWS CodeBuild öffnen <br>
 2. Build projects -> scraperdeploymenttest <br>
