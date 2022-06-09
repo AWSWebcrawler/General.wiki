@@ -17,3 +17,4 @@
 - [05a - Identity and Access Management](https://github.com/AWSWebcrawler/General/wiki/05a-Identity-and-Access-Management)
 - [05b - AWS Architektur](https://github.com/AWSWebcrawler/General/wiki/05b-AWS-Architektur)
 - [05c - Manuelles Deployment von Dockerimages nach AWS](https://github.com/AWSWebcrawler/General/wiki/Manuelles-Deployment-von-Dockerimages-nach-AWS)
+- [05d - (einfacheres) Deployment von Images aus GIT nach AWS](https://github.com/AWSWebcrawler/General/wiki/(einfacheres)-Deployment-von-Images-aus-GIT-nach-AWS)
