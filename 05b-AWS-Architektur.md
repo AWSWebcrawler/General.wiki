@@ -1,6 +1,7 @@
 # AWS Architektur
 ## Architektur-Schaubild AWS
 <img width="872" alt="AWS Architektur" src="https://user-images.githubusercontent.com/82458294/164261080-7d280216-4d79-4e6a-b7bc-1ac234d2a144.png">
+![WebScraper-Architektur](https://i.imgur.com/tPaBvsf.png)
 
 ## Allgemeine Links zur Doku von AWS
 * https://docs.aws.amazon.com/#
